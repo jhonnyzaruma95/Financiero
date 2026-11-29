@@ -48,7 +48,16 @@ public class Banco {
 			}else {
 				return false;
 			}	
+	}
 		
+	public boolean transferir(double monto, Cuenta origen, Cuenta destino) {
+
+		  if (retirar(monto, origen)) {
+		      depositar(monto, destino);
+		      return true;
+		  } else {
+		      return false;
+		    }
 		
 	}
 	
